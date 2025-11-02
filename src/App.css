@@ -46,19 +46,24 @@ body {
   margin-bottom: 15px;
 }
 
-/*.product-list {
-  flex: 3;
+.product-list {
+  flex: 4;
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
-  gap: 20px;
-}*/
+  grid-template-columns: repeat(auto-fit, minmax(400px, 10fr));
+  gap: 5px; /* reduced from 20px to 10px */
+}
 
 .product-card {
+  display: flex;
+  flex-direction: column;
   background: #fff;
   border: 1px solid #ddd;
-  padding: 15px;
+  padding: 0px; /* reduce padding if you want tighter cards */
   text-align: center;
+  transition: transform 0.2s, box-shadow 0.2s;
+  padding-top: 0px;
 }
+
 
 .footer {
   background-color: black;
@@ -113,6 +118,8 @@ body {
   display: flex;
   flex-wrap: wrap;
   margin-top: 20px;
+  margin-left:80px;
+  margin-right: 80px;
   justify-content: space-between;
 }
 
@@ -133,17 +140,30 @@ body {
 .footer-links ul li:hover {
   text-decoration: underline;
 }
-
 .copyright {
   display: flex;
   margin-top: 20px;
   font-size: 14px;
   justify-content: center;
+  margin-left: 40px;
+  margin-right: 200px;
 }
 .first-part{
   display: flex;
   flex-direction: row;
   justify-content: space-between;
+  margin-left: 70px;
+  margin-right: 70px;
+}
+.currency-badge {
+  display: flex;
+  align-items: center;
+  background-color: #000;
+  color: #fff;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-family: Arial, sans-serif;
+  width: auto;
 }
 
 /* ===== Navbar General Styles ===== */
@@ -316,13 +336,18 @@ body {
 .hero-text h1 {
   font-size: 2.5rem;
   margin-bottom: 10px;
+  display: flex;
+  justify-content: center;
 }
 
 .hero-text p {
   font-size: 1.1rem;
   color: #555;
   max-width: 600px;
+  margin: 0 auto; /* centers the paragraph within its container */
+  text-align: center; /* centers the text inside the paragraph */
 }
+
 
 .second-half {
   display: flex;
@@ -339,7 +364,7 @@ body {
 }
 
 .filters-container {
-  flex: 2;
+  flex: 1;
 }
 
 .toggle-filters-btn {
@@ -409,41 +434,7 @@ body {
   }
 }
 
-.product-card {
-  border: 1px solid #ddd;
-  border-radius: 8px;
-  padding: 20px;
-  width: 250px;
-  text-align: center;
-}
-
-.product-image {
-  width: 100%;
-  height: auto;
-  margin-bottom: 10px;
-}
-
-.product-price {
-  font-weight: bold;
-  margin: 10px 0;
-}
-
-.product-buttons .btn-primary {
-  background-color: #007bff;
-  color: #fff;
-  border: none;
-  padding: 8px 12px;
-  margin: 5px;
-  border-radius: 4px;
-  cursor: pointer;
-}
-
-.product-buttons .btn-secondary {
-  background-color: #6c757d;
-  color: #fff;
-  border: none;
-  padding: 8px 12px;
-  margin: 5px;
-  border-radius: 4px;
-  cursor: pointer;
+.icon-container{
+  display:flex;
+  flex-direction: row;
 }
